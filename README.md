@@ -1,3 +1,5 @@
+> **Galaga-style shooter with C++ and the Win32 API**, using a Unity-like GameObject framework.
+
 
 > C++ WinAPI를 이용하여 개발한 슈팅 게임입니다. <br>
 > 대학교 2학년 2학기에 작업을 하였으며, 각각 대학교 과제를 위해 제작한 게임입니다.
